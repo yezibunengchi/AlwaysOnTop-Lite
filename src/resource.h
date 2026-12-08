@@ -1,0 +1,14 @@
+#pragma once
+
+#define IDI_APP_ICON 101
+
+// Tray menu commands
+#define IDM_TRAY_SETTINGS      2001
+#define IDM_TRAY_UNPIN_ALL     2002
+#define IDM_TRAY_TOGGLE_BORDER 2003
+#define IDM_TRAY_TOGGLE_SOUND  2004
+#define IDM_TRAY_TOGGLE_SYSMENU 2005
+#define IDM_TRAY_TOGGLE_STARTUP 2006
+#define IDM_TRAY_OPEN_CONFIG   2007
+#define IDM_TRAY_RELOAD_CONFIG 2008
+#define IDM_TRAY_EXIT          2009

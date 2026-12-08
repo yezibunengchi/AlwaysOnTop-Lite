@@ -1,0 +1,25 @@
+# Local build artifacts & downloaded toolchains/upstream sources
+tools/
+upstream/
+build/
+dist/
+release/
+
+# User runtime config
+settings.json
+
+# Compiled binaries & object files
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.zip
+*.7z
+
+# IDE / OS junk
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini

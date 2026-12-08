@@ -1,0 +1,34 @@
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP_ICON ICON "res/AlwaysOnTop.ico"
+1 RT_MANIFEST "AlwaysOnTopLite.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "AlwaysOnTop Lite (Based on Microsoft PowerToys)"
+            VALUE "FileDescription", "AlwaysOnTop Lite - 轻量级窗口置顶工具"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "AlwaysOnTopLite"
+            VALUE "LegalCopyright", "Based on Microsoft PowerToys AlwaysOnTop (MIT License)"
+            VALUE "OriginalFilename", "AlwaysOnTopLite.exe"
+            VALUE "ProductName", "AlwaysOnTop Lite"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
